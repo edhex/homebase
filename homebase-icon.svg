@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180"><defs><linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30353d"/><stop offset="1" stop-color="#08090b"/></linearGradient><linearGradient id="a"><stop stop-color="#f9c9aa"/><stop offset=".45" stop-color="#c875a1"/><stop offset="1" stop-color="#418dd6"/></linearGradient><linearGradient id="b"><stop stop-color="#4c6970"/><stop offset=".5" stop-color="#a5bac2"/><stop offset="1" stop-color="#f2d3bd"/></linearGradient><linearGradient id="c" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#08090b"/><stop offset="1" stop-color="#343940"/></linearGradient><mask id="mark"><rect width="180" height="180" fill="#000"/><g transform="translate(9 15) scale(.9)"><path d="M31 82 82 38 Q90 31 98 38 L149 82 Q155 88 150 94 Q147 98 140 98 H136 V132 Q136 145 123 145 H57 Q44 145 44 132 V98 H40 Q31 98 28 91 Q26 86 31 82 Z" fill="#fff"/><path d="M106 83 C101 78 96 76 89 76 C79 76 73 82 73 89 C73 97 81 100 90 103 C99 106 107 109 107 117 C107 125 100 130 90 130 C82 130 75 127 70 122 M90 69 V137" fill="none" stroke="#000" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></g></mask></defs><rect width="180" height="180" fill="url(#base)"/><rect x="24" y="17" width="132" height="108" rx="23" fill="url(#a)"/><rect x="17" y="29" width="146" height="112" rx="24" fill="url(#b)"/><rect x="10" y="42" width="160" height="128" rx="27" fill="url(#c)"/><rect width="180" height="180" fill="#fafafa" mask="url(#mark)"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+<defs>
+<linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#51565c"/><stop offset=".48" stop-color="#202326"/><stop offset="1" stop-color="#08090b"/></linearGradient>
+<linearGradient id="top"><stop stop-color="#ffdcc6"/><stop offset=".32" stop-color="#e88d9b"/><stop offset=".67" stop-color="#358bd5"/><stop offset="1" stop-color="#15324c"/></linearGradient>
+<radialGradient id="topGlow" cx=".12" cy=".05" r=".8"><stop stop-color="#fff4de" stop-opacity=".9"/><stop offset="1" stop-color="#fff4de" stop-opacity="0"/></radialGradient>
+<linearGradient id="mid"><stop stop-color="#152526"/><stop offset=".35" stop-color="#769c9d"/><stop offset=".67" stop-color="#c0c1c9"/><stop offset="1" stop-color="#ffdbba"/></linearGradient>
+<radialGradient id="midGlow" cx=".86" cy=".05" r=".8"><stop stop-color="#ffe0c4" stop-opacity=".85"/><stop offset="1" stop-color="#ffe0c4" stop-opacity="0"/></radialGradient>
+<linearGradient id="face" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#060709"/><stop offset=".45" stop-color="#101214"/><stop offset="1" stop-color="#303438"/></linearGradient>
+<radialGradient id="gloss" cx=".84" cy=".04" r=".86"><stop stop-color="#70777d" stop-opacity=".27"/><stop offset="1" stop-color="#70777d" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="180" height="180" fill="url(#frame)"/>
+<rect x="7" y="7" width="166" height="166" rx="36" fill="#08090a"/>
+<rect x="14" y="14" width="152" height="104" rx="27" fill="url(#top)"/>
+<rect x="14" y="14" width="152" height="104" rx="27" fill="url(#topGlow)"/>
+<rect x="14" y="14" width="152" height="104" rx="27" fill="none" stroke="#ffffff" stroke-opacity=".22"/>
+<rect x="14" y="40" width="152" height="110" rx="26" fill="url(#mid)"/>
+<rect x="14" y="40" width="152" height="110" rx="26" fill="url(#midGlow)"/>
+<rect x="14" y="40" width="152" height="110" rx="26" fill="none" stroke="#ffffff" stroke-opacity=".16"/>
+<rect x="12" y="66" width="156" height="104" rx="28" fill="url(#face)"/>
+<rect x="12" y="66" width="156" height="104" rx="28" fill="url(#gloss)"/>
+<rect x="12" y="66" width="156" height="104" rx="28" fill="none" stroke="#ffffff" stroke-opacity=".1"/>
+<path d="M73 74h34" stroke="#fff" stroke-opacity=".22" stroke-width="2.8" stroke-linecap="round"/>
+<g fill="none" stroke="#fafafa" stroke-linecap="round" stroke-linejoin="round">
+<path d="M58 114 86 89q4-3.5 8 0l28 25v29q0 5-5 5H63q-5 0-5-5Z" stroke-width="6.5"/>
+<path d="M100 110c-3-3-6-4-10-4-5.5 0-9 3-9 7 0 4 4 6 9 7 6 1.5 10 4 10 8 0 5-4 8-10 8-4 0-8-2-11-5M90 102v38" stroke-width="5.4"/>
+</g></svg>
